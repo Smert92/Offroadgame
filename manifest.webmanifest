@@ -1,0 +1,19 @@
+{
+  "name": "Arazi Ustası",
+  "short_name": "Arazi Ustası",
+  "description": "Telefon ve bilgisayarda oynanabilen Türkçe arazi sürüş oyunu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#16201c",
+  "theme_color": "#16201c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
