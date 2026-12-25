@@ -17,4 +17,4 @@ Telefonda ekrandaki düğmeleri kullanın. Bilgisayarda WASD veya ok tuşlarıyl
 
 ## Teknik notlar
 
-Oyun Three.js r128 ile WebGL kullanır. Karlı, kumlu ve ormanlık haritaların ışık, zemin dokusu ve parçacık efektleri farklıdır. **Yüksek** grafik ayarı gerçek zamanlı araç gölgelerini açar; mobil performans için **Orta** ayarı tercih edilebilir. Otomatik render çözünürlüğü ölçekleme de kullanılabilir. HDR ekran çıktısı garanti edilmez; görsel ton eşleme, tek başına gerçek HDR desteği anlamına gelmez. Araç fiziği oynanış odaklı bir yaklaşımdır; tam fizik simülasyonu değildir.
+Oyun Three.js r128 ile WebGL kullanır. Grafik kalitesi ayarları ve otomatik render çözünürlüğü ölçekleme performansa göre kullanılabilir. HDR ekran çıktısı garanti edilmez; görsel ton eşleme, tek başına gerçek HDR desteği anlamına gelmez. Araç fiziği oynanış odaklı bir yaklaşımdır; tam fizik simülasyonu değildir.
